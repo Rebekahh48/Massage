@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги и Цены | Массаж Дмитрий Галкин</title>
+    <style>
+        :root { 
+            --primary-color: #8b5a2b; 
+            --bg-color: #fdfbf7; 
+            --text-color: #333; 
+            --light-bg: #f4eee0; 
+        }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            line-height: 1.6; 
+        }
+        header { background-color: var(--primary-color); color: white; padding: 1rem 0; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 20px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        h1, h2 { color: var(--primary-color); }
+        footer { background-color: var(--light-bg); text-align: center; padding: 20px; margin-top: 40px; }
+        footer a { color: var(--primary-color); }
+        
+        /* Стили для таблицы */
+        table { width: 100%; border-collapse: collapse; margin-bottom: 40px; background-color: white; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        caption { font-size: 1.2em; font-weight: bold; margin-bottom: 10px; color: var(--primary-color); text-align: left; }
+        th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #ddd; }
+        thead th { background-color: var(--light-bg); color: var(--text-color); }
+        tbody tr:hover { background-color: #f9f9f9; }
+        .category-header { background-color: #e8dfd3; font-weight: bold; }
+        tfoot td { font-weight: bold; text-align: right; background-color: var(--light-bg); }
+
+        /* Стили для медиа-секций */
+        .media-section { margin: 40px 0; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        
+        /* Стили для красивого видео (по центру) */
+        .video-block {
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+        .custom-video {
+            width: 100%; 
+            max-width: 700px; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            display: block;
+            margin: 0 auto; 
+            background-color: #000;
+        }
+        .video-caption {
+            margin-top: 15px;
+            color: #666;
+            font-style: italic;
+            font-size: 0.95em;
+        }
+
+        /* Стили для списка описаний */
+        dl { background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        dt { font-weight: bold; color: var(--primary-color); margin-top: 15px; }
+        dd { margin-left: 0; margin-bottom: 10px; }
+        
+        /* Стили для оглавления */
+        .toc { background: #f4eee0; padding: 20px 30px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .toc h2 { margin-top: 0; margin-bottom: 15px; font-size: 1.2rem; }
+        .toc ul { margin: 0; padding-left: 20px; }
+        .toc li { margin-bottom: 8px; }
+        .toc a { color: #333; text-decoration: none; transition: color 0.2s; }
+        .toc a:hover { color: var(--primary-color); text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="materials.html">Услуги и Прайс</a></li>
+                <li><a href="about.html">Обо мне и Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Услуги и Прайс-лист</h1>
+        
+        <!-- Якорное оглавление -->
+        <nav class="toc" aria-label="Оглавление страницы">
+            <h2>Содержание:</h2>
+            <ul>
+                <li><a href="#price">Прайс-лист</a></li>
+                <li><a href="#media">Видео и аудио</a></li>
+                <li><a href="#map">Карта проезда</a></li>
+                <li><a href="#terms">Расшифровка услуг</a></li>
+            </ul>
+        </nav>
+
+        <!-- ТАБЛИЦА -->
+        <section id="price">
+            <table>
+                <caption>Актуальные цены на услуги массажа</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Вид услуги</th>
+                        <th scope="col">Стоимость (руб.)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td colspan="2" class="category-header">Классический массаж</td></tr>
+                    <tr><td>Спина</td><td>1500</td></tr>
+                    <tr><td>ШВЗ + руки</td><td>1200</td></tr>
+                    <tr><td>Общий</td><td>2000</td></tr>
+                    <tr><td colspan="2" class="category-header">Спортивный массаж</td></tr>
+                    <tr><td>Спина</td><td>1800</td></tr>
+                    <tr><td>Общий</td><td>2500</td></tr>
+                    <tr><td colspan="2" class="category-header">Другие виды массажа</td></tr>
+                    <tr><td>Вакуумно-баночный</td><td>800</td></tr>
+                    <tr><td>Лимфодренажный</td><td>1500</td></tr>
+                    <tr><td>Антицеллюлитный</td><td>2000</td></tr>
+                    <tr><td>Рефлекторный массаж стоп + ноги</td><td>1200</td></tr>
+                </tbody>
+                <tfoot>
+                    <tr><td colspan="2">При покупке курса из 10 сеансов — скидка 10%</td></tr>
+                </tfoot>
+            </table>
+        </section> 
+
+        <!-- МУЛЬТИМЕДИА (ВИДЕО И АУДИО) -->
+        <section id="media" class="media-section">
+            <h2>Видеоматериалы</h2>
+            <div style="text-align: center; margin-bottom: 20px;">
+               <video controls style="width: 100%; max-width: 400px; max-height: 500px; border-radius: 15px; box-shadow: 0 4px 15px rgba(139, 90, 43, 0.2);">
+                    <!-- Путь к вашему файлу из папки media -->
+                    <source src="media/massage.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает видеоэлемент.
+                </video>
+                
+		<!-- Подпись под видео -->
+                <p style="font-size: 0.9em; color: #7a7a8c; margin-top: 8px;">Фрагмент процесса расслабляющего массажа.</p>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
+
+            <h2>Атмосфера для релаксации</h2>
+            <p>Послушайте расслабляющую музыку для настроения:</p>
+
+            <audio controls>
+                <source src="media/relax.mp3" type="audio/mpeg">
+                Ваш браузер не поддерживает аудиоэлемент.
+            </audio>
+        </section>
+
+	  <!-- БЛОК С YOUTUBE -->
+        <section id="youtube" class="media-section">
+            <h2>Массаж для новичков</h2>
+            <p>Если вы только начинаете знакомство с миром массажа, это видео поможет вам понять базовые принципы и подготовиться к первому сеансу.</p>
+            
+            <div style="text-align: center; margin-bottom: 15px;">
+                <iframe src="https://www.youtube.com/embed/G1lGDuo4GVw?rel=0" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen
+                        style="width: 100%; max-width: 600px; height: 350px; border-radius: 8px; border: none;">
+                </iframe>
+            </div>
+            
+            <p style="text-align: center;">
+                <a href="https://youtu.be/G1lGDuo4GVw" target="_blank" rel="noopener">Смотреть видео напрямую на YouTube</a>
+            </p>
+        </section>
+
+        <!-- ЛОКАЛЬНЫЙ IFRAME С КАРТОЙ -->
+        <section id="map" class="media-section">
+           <h2>Карта проезда</h2>
+           <p>Вы можете ознакомиться с моим местоположением на карте ниже. <a href="map.html" target="map_frame">Обновить карту</a>.</p>
+           <iframe src="map.html" name="map_frame" width="100%" height="300" title="Карта проезда к кабинету массажа" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+        </section>
+
+        <!-- БЛОК С ОПИСАНИЕМ -->
+         <aside id="terms">
+            <h2>Расшифровка популярных услуг</h2>
+            <dl>
+                <dt>Лимфодренажный массаж</dt>
+                <dd>Техника, направленная на выведение излишней жидкости из тканей, снятие отеков и улучшение общего тонуса кожи.</dd>
+                <dt>Вакуумно-баночный массаж</dt>
+                <dd>Воздействие на глубокие слои кожи с помощью вакуума. Отлично подходит для проработки спины и снятия мышечных зажимов.</dd>
+                <dt>Спортивный массаж</dt>
+                <dd>Применяется для подготовки тела к физическим нагрузкам, ускорения восстановления после тренировок и профилактики травм.</dd>
+            </dl>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Дмитрий Галкин. Массаж в Новокуйбышевске.</p>
+        <p>Связь: <a href="tel:+79272951842">+7 (927) 295-18-42</a> | <a href="mailto:galkin_dima080@icloud.com">galkin_dima080@icloud.com</a></p>
+    </footer>
+
+</body>
+</html>

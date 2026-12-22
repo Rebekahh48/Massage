@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Массаж в Новокуйбышевске | Дмитрий Галкин</title>
+    <style>
+        :root { --primary-color: #8b5a2b; --bg-color: #fdfbf7; --text-color: #333; --light-bg: #f4eee0; --tg-color: #2AABEE; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        header { background-color: var(--primary-color); color: white; padding: 1rem 0; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 20px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        h1, h2, h3 { color: var(--primary-color); }
+        .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-bottom: 40px; }
+        .hero-text { flex: 1; min-width: 300px; }
+        .hero-img { flex: 1; min-width: 300px; margin: 0; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .hero-img img { width: 100%; height: auto; display: block; }
+        .hero-img figcaption { font-size: 0.85em; color: #666; padding: 10px; background: white; text-align: center; }
+        .btn { display: inline-block; background-color: var(--primary-color); color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 15px; font-weight: bold; }
+        .btn:hover { background-color: #6b441f; }
+        .tg-box { background-color: #e6f5fc; border: 1px solid var(--tg-color); border-radius: 8px; padding: 20px; margin: 30px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px; }
+        .tg-box p { margin: 0; font-weight: bold; font-size: 1.1em; }
+        .btn-tg { background-color: var(--tg-color); display: inline-flex; align-items: center; gap: 8px; color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; font-weight: bold; }
+        .btn-tg:hover { background-color: #1e8fcc; }
+        footer { background-color: var(--light-bg); text-align: center; padding: 20px; margin-top: 40px; }
+        footer a { color: var(--primary-color); }
+        blockquote { border-left: 4px solid var(--primary-color); background: #f9f5f0; margin: 20px 0; padding: 15px 20px; font-style: italic; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="materials.html">Услуги и Прайс</a></li>
+                <li><a href="about.html">Обо мне и Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main itemscope itemtype="https://schema.org/HealthAndBeautyBusiness">
+        <section class="hero">
+            <div class="hero-text">
+                <h1 itemprop="name">Профессиональный массаж в Новокуйбышевске</h1>
+                <p itemprop="description">Расслабьтесь, восстановите силы и снимите напряжение, ведь любовь начинается с тебя!</p>
+                <p>Меня зовут Дмитрий Галкин. Я помогу вашему телу обрести легкость и здоровье.</p>
+                <a href="about.html" class="btn">Записаться на сеанс</a>
+            </div>
+            
+            <!-- Изображение в figure с figcaption -->
+            <figure class="hero-img">
+                <img src="https://sun9-64.vkuserphoto.ru/s/v1/ig2/lVJdA3lglWoqX8xagj9KjPhP4xGIMQ157aRjiQyYrC2qExtxeuVHNZORMXiFSvfxrCnVeuoDRRd86L4BPU1QioDc.jpg?quality=95&as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,960x1280&from=bu&cs=960x0" alt="Уютный и светлый кабинет для массажа" width="500" height="600">
+                <figcaption>Мой кабинет оборудован для вашего комфорта. Формат JPEG выбран для баланса между качеством и скоростью загрузки.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Цитата с источником -->
+                <blockquote cite="https://example.com/massage-quotes">
+            <p>«Здоровье — это не всё, но без него всё остальное — ничто.»</p>
+            <footer>— <cite>Сократ</cite></footer>
+        </blockquote>
+
+        <!-- Верхний и нижний индексы -->
+        <p>Площадь моего кабинета составляет 15 м<sup>2</sup>, что обеспечивает полный комфорт. Для дезинфекции оборудования используется раствор H<sub>2</sub>O<sub>2</sub>.</p>
+
+        <section>
+            <h2>Почему выбирают меня?</h2>
+            <ul>
+                <li>Индивидуальный подход к каждому клиенту.</li>
+                <li>Сертифицированный специалист (подтверждено дипломом).</li>
+                <li>Комфортный и стерильный кабинет (смотрите фото выше).</li>
+                <li>Широкий спектр услуг: от расслабляющего до спортивного массажа.</li>
+            </ul>
+        </section>
+
+	<section class="media-section">
+            <h2>Атмосфера кабинета</h2>
+            <img src="https://sun9-65.vkuserphoto.ru/s/v1/ig2/0M5Wm19xtsykFLgfYxHCeFA0dcyJ62fHv8Z0uGifpUYJnd-PpEdZcaJTpvRa3Yqx_l1cmyvB2AZ657bsksmaOsOE.jpg?as=32x43,48x64,72x96,108x144,160x213,240x320,360x480,480x640,540x720,640x853,720x960,960x1280&cs=960x0&from=bu&quality=95&u=rMlWkhRdkzVKYL1Djh54MXzvbnGmCDgPuplVZhn4svQ" alt="Процесс массажа" width="350" height="230" loading="lazy" style="max-width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto;">
+        </section>
+
+        <!-- Микроданные -->
+        <section itemscope itemtype="https://schema.org/Service">
+            <h2 itemprop="name">Популярная услуга: Классический массаж спины</h2>
+            <p itemprop="description">Глубокая проработка мышц спины для снятия усталости и напряжения.</p>
+            <p>Стоимость: <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="price">1500</span> <span itemprop="priceCurrency">RUB</span>
+            </span></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Дмитрий Галкин. Массаж в Новокуйбышевске.</p>
+        <p>Телефон: <a href="tel:+79272951842">+7 (927) 295-18-42</a> | Telegram: <a href="https://t.me/massage_dmitry_galkin" target="_blank" rel="noopener">@massage_dmitry_galkin</a></p>
+    </footer>
+
+</body>
+</html>

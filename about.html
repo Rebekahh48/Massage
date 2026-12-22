@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обо мне и Контакты | Массаж Дмитрий Галкин</title>
+    <style>
+        :root { --primary-color: #8b5a2b; --bg-color: #fdfbf7; --text-color: #333; --light-bg: #f4eee0; --tg-color: #2AABEE; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        header { background-color: var(--primary-color); color: white; padding: 1rem 0; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 20px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        main { max-width: 1000px; margin: 0 auto; padding: 20px; }
+        h1, h2 { color: var(--primary-color); }
+        footer { background-color: var(--light-bg); text-align: center; padding: 20px; margin-top: 40px; }
+        
+        .about-container { display: flex; gap: 30px; align-items: flex-start; margin-bottom: 40px; flex-wrap: wrap; }
+        .about-photo { flex: 1; min-width: 250px; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .about-photo img { width: 100%; height: auto; display: block; }
+        .about-text { flex: 2; min-width: 300px; }
+        
+        .contact-card { background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); margin-bottom: 20px; }
+        .contact-card a { color: var(--primary-color); text-decoration: none; font-weight: bold; }
+        .contact-card a:hover { text-decoration: underline; }
+        
+        .btn-tg { display: inline-block; background-color: var(--tg-color); color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+        .btn-tg:hover { background-color: #1e8fcc; }
+
+        .hrecipe-box { background: #fff; border-left: 4px solid var(--primary-color); padding: 20px; margin: 30px 0; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        
+        form { display: flex; flex-direction: column; gap: 15px; max-width: 400px; }
+        label { font-weight: bold; }
+        input, textarea, button { padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-family: inherit; }
+        
+        textarea { resize: none; }
+
+        button { background-color: var(--primary-color); color: white; border: none; cursor: pointer; font-weight: bold; }
+        button:hover { background-color: #6b441f; }
+
+        /* Стили для аккуратной рубиновой нотации */
+        ruby { display: inline; }
+        rt { display: inline; font-size: inherit; color: inherit; font-weight: normal; }
+        rt::before { content: " ("; }
+        rt::after { content: ")"; }
+        rp { display: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="materials.html">Услуги и Прайс</a></li>
+                <li><a href="about.html">Обо мне и Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Обо мне</h1>
+        
+        <section class="about-container">
+            <div class="about-photo">
+                <img src="https://sun9-61.vkuserphoto.ru/s/v1/ig2/_pEhXtKEPrTu0V7Ywao01H0d1Cbq62eRzkAHeN8uIjqRW-0H05332vlpyx7h8UXVbUF-e2qPcHNwpy_uUZDhn3ZA.jpg?quality=95&as=32x42,48x63,72x94,108x142,160x210,240x314,360x472,480x629,540x708,640x839,720x943,1080x1415,1280x1677,1440x1887&from=bu&u=06d7GbSCW2TT62mPV3QA5RCuJrnK8RGIFPVlbTDw1rw&cs=1440x0" alt="Дмитрий Галкин, сертифицированный массажист" width="400" height="500" loading="lazy">
+            </div>
+            <div class="about-text">
+                <h2>Дмитрий Галкин</h2>
+                <p>Меня зовут Дмитрий. Я — профессиональный массажист, работающий в Новокуйбышевске. Мое главное правило: <strong>«Расслабьтесь, восстановите силы и сияйте, ведь любовь начинается с тебя!»</strong></p>                
+                <p>В своей работе я часто прорабатываю <ruby>ШВЗ<rp>(</rp><rt>Шейно-воротниковая зона</rt><rp>)</rp></ruby>, чтобы снять мышечные зажимы.</p>
+                <p>Я имею профильное образование и сертификаты, подтверждающие мою квалификацию. В своей работе я использую <em>только</em> проверенные методики, направленные на оздоровление организма, снятие боли и напряжения.</p>
+            </div>
+        </section>
+
+        <section class="contact-card vcard">
+            <h2 class="fn">Мои контакты</h2>
+            <p><strong>Телефон:</strong> <a href="tel:+79272951842" class="tel">+7 (927) 295-18-42</a></p>
+            <p><strong>Email:</strong> <a href="mailto:galkin_dima080@icloud.com" class="email">galkin_dima080@icloud.com</a></p>
+            <p><strong>Telegram-канал:</strong> <a href="https://t.me/massage_dmitry_galkin" target="_blank" rel="noopener">@massage_dmitry_galkin</a></p>
+            <p><strong>VK / MAX:</strong> <a href="https://vk.com/massage_galkin_dmitry" target="_blank" rel="noopener">@massage_galkin_dmitry</a></p>
+            <p class="adr"><strong>Адрес:</strong> <span class="locality">г. Новокуйбышевск</span>, <span class="street-address">ул. Ленинградская, д. 11</span></p>
+            
+            <a href="https://t.me/massage_dmitry_galkin" class="btn-tg" target="_blank" rel="noopener">Перейти в Telegram-канал</a>
+        </section>
+
+        <article class="hrecipe-box hrecipe">
+            <h3 class="fn">Рецепт идеального расслабления</h3>
+            <p class="summary">Как подготовиться к сеансу массажа, чтобы получить максимум пользы:</p>
+            <p><strong>Ингредиенты (условия):</strong></p>
+            <ul>
+                <li class="ingredient">Комфортная температура в комнате (23-25°C)</li>
+                <li class="ingredient">Отсутствие спешки (выделите 1-1.5 часа)</li>
+                <li class="ingredient">Легкий перекус за час до сеанса</li>
+            </ul>
+            <p><strong>Инструкция:</strong></p>
+            <ol class="instructions">
+                <li>Примите теплый душ перед приходом.</li>
+                <li>Сообщите мастеру об имеющихся противопоказаниях.</li>
+                <li>Займите удобное положение и постарайтесь отключить мысли.</li>
+                <li>После сеанса выпейте стакан воды.</li>
+            </ol>
+        </article>
+
+        <section>
+            <h2>Оставить заявку на обратный звонок</h2>
+            <form action="mailto:galkin_dima080@icloud.com" method="POST" enctype="text/plain">
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" name="name" required placeholder="Введите имя">
+                
+                <label for="phone">Номер телефона:</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+7 (___) ___-__-__">
+                
+                <label for="message">Комментарий (необязательно):</label>
+                <textarea id="message" name="message" rows="3" placeholder="Какой массаж вас интересует?"></textarea>
+                
+                <button type="submit">Отправить заявку</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Дмитрий Галкин. Все права защищены.</p>
+        <p>Связь: <a href="mailto:galkin_dima080@icloud.com" style="color: var(--primary-color);">galkin_dima080@icloud.com</a></p>
+    </footer>
+
+</body>
+</html>
